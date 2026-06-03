@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "new--inspection",
+  "compatibility_date": "2026-06-03",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "ihop-cloudflare-app"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
